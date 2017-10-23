@@ -24,35 +24,22 @@ Most people never set goals for themselves or their business at all.
       One day leads to another and the days continue to disappear without success. 
 How can you get to where you want to go if you don't know where you're
       going?
-The biggest roadblock to goal setting is YOU. Setting goals requires
-      you 
-to actually write down your dreams and put a date of accomplishment on 
-them. 
-Do not get in the habit of working your business without goals. This
-      leads to apathy and an empty checking account.
-Goals are the lifeblood of your business. Written goals that
-      is. Statistics have shown over and over that small businesses fail within
-      the first five years. You do not want to become a statistic; you want
-      to become a success.
+
+The biggest roadblock to goal setting is YOU. Setting goals requires you to actually write down your dreams and put a date of accomplishment on them. 
+
+Do not get in the habit of working your business without goals. This leads to apathy and an empty checking account.
+Goals are the lifeblood of your business. Written goals that is. Statistics have shown over and over that small businesses fail within the first five years. You do not want to become a statistic; you want to become a success.
 So how do you become successful at setting goals?
-The first step, obviously, is to write down your intentions or
-      exactly what you want to achieve. What intentions do you have for your
-      life and your business? Write them down. When would you like to achieve
-      them by? Put a date of accomplishment on your goals. 
-Get a pad of paper and start writing NOW. Be bold and write them all
-      down. Your intentions are now your goals. 
+
+The first step, obviously, is to write down your intentions or exactly what you want to achieve. What intentions do you have for your life and your business? Write them down. When would you like to achieve them by? Put a date of ccomplishment on your goals. 
+
+Get a pad of paper and start writing NOW. Be bold and write them all down. Your intentions are now your goals. 
 Think BIG! You must be clear... 
-You now have goals with deadlines. Your first step is accomplished but
-      this is only half of the battle. Now comes the tricky part.
+You now have goals with deadlines. Your first step is accomplished but this is only half of the battle. Now comes the tricky part.
       Gut check time... 
-Do you feel as though you can achieve your goals? Do you actually believe you
-      can achieve your goals? 
-Ahhhh, the look I see you giving your computer screen right now could
-      melt ice. "Of course I believe I can achieve my goals" you
-      say. "Why else would I have written them down?"
-Well, writing them down is all fine and good but if don't actually believe
-      deep down that you can achieve your goals, then they are meaningless.
-      And THAT is why most never achieve their goals with their business endeavors. 
+Do you feel as though you can achieve your goals? Do you actually believe you can achieve your goals? Ahhhh, the look I see you giving your computer screen right now could melt ice. "Of course I believe I can achieve my goals" you say. "Why else would I have written them down?"
+
+Well, writing them down is all fine and good but if don't actually believe deep down that you can achieve your goals, then they are meaningless. And THAT is why most never achieve their goals with their business endeavors. 
 If you do not believe you can achieve your goals...You can't. 
 You say you can. You wrote them down. But...
 If you do not truly feel you can achieve your goals with absolute
